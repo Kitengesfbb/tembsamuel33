@@ -7,7 +7,9 @@ Ouvrir `index.html` dans un navigateur.
 Les images et logos des projets sont dans `images/`. Garder les noms des fichiers lorsqu'ils sont remplacés. Les logos PNG sont affichés sans recadrage.
 
 ## Publier sur GitHub Pages
-Le dépôt `Kitengesfbb/tembsamuel33` est configuré pour déployer le site statique avec GitHub Actions à chaque mise à jour de la branche `main`.
+Dans les paramètres du dépôt, ouvrir **Settings > Pages**, puis choisir **GitHub Actions** comme source de déploiement. Cette activation initiale doit être faite une seule fois.
+
+Ensuite, le workflow déploie le site statique à chaque mise à jour de la branche `main`.
 
 URL du site : https://kitengesfbb.github.io/tembsamuel33/
 
