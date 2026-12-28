@@ -4,7 +4,7 @@
 Ouvrir `index.html` dans un navigateur.
 
 ## Images
-Les images et logos des projets sont dans `images/`. Garder les noms des fichiers lorsqu'ils sont remplacés. Les logos PNG sont affichés sans recadrage.
+La photo de profil est `images/profil.png`. Les images et logos des projets sont dans `images/`. Garder les noms des fichiers lorsqu'ils sont remplacés. Les logos PNG sont affichés sans recadrage.
 
 ## Publier sur GitHub Pages
 Dans les paramètres du dépôt, ouvrir **Settings > Pages**, puis choisir **GitHub Actions** comme source de déploiement. Cette activation initiale doit être faite une seule fois.
